@@ -6,7 +6,7 @@ export function SiteChrome({ children }: { children: ReactNode }) {
     <main className="site-shell">
       <header className="topbar">
         <a className="brand" href="/" aria-label="张晓檬个人实践首页">
-          <span className="brand-mark" aria-hidden="true">张</span>
+          <img className="brand-mark" src="/studio/sun.svg" width="44" height="44" alt="" />
           <span>张晓檬 / YANGMING</span>
         </a>
         <nav className="nav-links" aria-label="主导航">

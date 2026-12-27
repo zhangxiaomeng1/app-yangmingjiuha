@@ -77,7 +77,6 @@ export const ipPlan = {
   title: "张晓檬主动设计人生·长期个人 IP 计划",
   subtitle: "用真实经历做母题，用口播建立信任，用课程和作品承接价值。",
   identity: "人生实践记录者 · AI 产品独立开发者 · 一人公司实践者",
-  source: "飞书多维表格分析记录 · 2026 年 7 月",
   pillars: [
     { title: "主动设计人生", text: "讲选择、注意力、时间自由、职业尊严和长期行动，把人生观落到具体经历。" },
     { title: "AI 帮我做事", text: "用 WorkBuddy、Codex、豆包和 ChatGPT 演示从问题到交付的真实过程。" },
@@ -92,39 +91,14 @@ export const ipPlan = {
   ],
 };
 
-export const benchmarkAccount = {
-  name: "胡楚靓",
-  douyinId: "7124467",
-  followers: "889.2 万",
-  works: "1094 条",
-  likes: "1.91 亿",
-  avgLikes: "17.5 万 / 条",
-  aiAvgLikes: "36.7 万 / 条",
-  track: "生活 / 自媒体干货 / 美妆；AI 工具为新增垂类",
-  profileHref: "https://www.douyin.com/search/胡楚靓?type=user",
-  dataHref: "https://dy.feigua.cn/bloggeropen/35715B3AD4E12361",
-};
-
-export const benchmarkVideos = [
-  { number: "01", title: "如何用AI做自己的专属工作台（首条爆款）", category: "效果展示种草", tool: "WorkBuddy、Vibe coding", views: "4100 万", likes: "82.5 万", saves: "66.5 万", comments: "1.1 万", shares: "26.6 万", href: "https://www.douyin.com/search/胡楚靓 AI工作台?type=video" },
-  { number: "02", title: "AI工作台保姆级制作教程", category: "实操教程", tool: "WorkBuddy", views: "900 万", likes: "18.2 万", saves: "21.4 万", comments: "4200", shares: "7.3 万", href: "https://www.douyin.com/search/胡楚靓 AI工作台?type=video" },
-  { number: "03", title: "网友AI工作台作业合集展示", category: "案例互动", tool: "WorkBuddy", views: "470 万", likes: "9.5 万", saves: "8.7 万", comments: "1800", shares: "2.1 万", href: "https://www.douyin.com/search/胡楚靓 AI工作台?type=video" },
-];
-
-export const categoryComparison = [
-  { category: "效果展示种草类", avgLikes: "82.5 万", purpose: "拉流量、破圈传播", saveRatio: "80.6%" },
-  { category: "实操教程类", avgLikes: "18.2 万", purpose: "涨粉、留用户、建立专业度", saveRatio: "117.6%" },
-  { category: "案例互动类", avgLikes: "9.5 万", purpose: "促互动、拉长话题周期", saveRatio: "91.6%" },
-];
-
 export const works = [
-  { index: "01", name: "DeepCleanup", type: "iPhone · AI 工具", description: "从重复照片、截图和大视频开始，把混乱的相册变成可以重新掌控的空间。", href: "https://apps.apple.com/us/app/deepcleanup-photo-cleaner/id6777354576", accent: "lavender" },
-  { index: "02", name: "DeepCleanup for Mac", type: "Mac · AI 工具", description: "把同一套清理体验延伸到桌面，继续解决数字生活里的冗余。", href: "https://apps.apple.com/us/app/deepcleanup/id6777946333?mt=12", accent: "sand" },
-  { index: "03", name: "FocusLock", type: "iPhone · 注意力实践", description: "屏蔽无意识刷手机的入口，为深度工作、休息和真实连接留出空间。", href: "https://apps.apple.com/us/app/focuslock-app-blocker/id6781309683", accent: "peach" },
-  { index: "04", name: "LongShot", type: "iPhone · 效率工具", description: "把零散截图拼成一张连续、清晰、随时可以分享的长图。", href: "https://apps.apple.com/us/app/longshot-screenshot-stitch/id6745420963", accent: "blue" },
-  { index: "05", name: "LifeLog", type: "iPhone · 个人记录", description: "倒计时、重要日子和私密记录，让生活留下可以回看的轨迹。", href: "https://apps.apple.com/us/app/lifelog-countdown-journal/id1610261169", accent: "rose" },
-  { index: "06", name: "RatePilot", type: "海外 · 开发者工具", description: "帮助开发者比较不同市场的 App 与订阅定价策略。", href: "https://apps.apple.com/us/app/ratepilot-fx-pricing/id6782362394", accent: "mint" },
-  { index: "07", name: "Stamp Studio", type: "iPhone / iPad · 效率工具", description: "导入文档、创建签名与印章，再把处理后的 PDF 带走。", href: "https://apps.apple.com/br/app/stamp-studio/id6790093959", accent: "yellow" },
-  { index: "08", name: "X Autonomy Countdown", type: "Mac · 专注工具", description: "常驻菜单栏的倒计时，把一个当下任务清楚地放在眼前。", href: "https://apps.apple.com/us/app/x%E8%87%AA%E4%B8%BB%E5%80%92%E8%AE%A1%E6%97%B6/id6504705716?mt=12", accent: "grey" },
-  { index: "09", name: "DuoCue · 双拍", type: "iPhone · 创作者工具", description: "同时记录前后摄像头，让表达、提词和创作过程更自然。", href: "https://github.com/zhangxiaomeng1/DualCamCreator", accent: "violet" },
+  { index: "01", name: "FocusLock", icon: "/studio/icons/focuslock.webp", type: "iPhone · 注意力实践", description: "屏蔽无意识刷手机的入口，为深度工作、休息和真实连接留出空间。", href: "https://apps.apple.com/us/app/focuslock-app-blocker/id6781309683", accent: "peach" },
+  { index: "02", name: "LifeLog", icon: "/studio/icons/lifelog.webp", type: "iPhone · 个人记录", description: "倒计时、重要日子和私密记录，让生活留下可以回看的轨迹。", href: "https://apps.apple.com/us/app/lifelog-countdown-journal/id1610261169", accent: "rose" },
+  { index: "03", name: "DeepCleanup", icon: "/studio/icons/deepcleanup-ios.webp", type: "iPhone · AI 工具", description: "从重复照片、截图和大视频开始，把混乱的相册变成可以重新掌控的空间。", href: "https://apps.apple.com/us/app/deepcleanup-photo-cleaner/id6777354576", accent: "lavender" },
+  { index: "04", name: "DuoCue · 双拍", icon: "/studio/icons/duocue.webp", type: "iPhone · 创作者工具", description: "同时记录前后摄像头，让表达、提词和创作过程更自然。", href: "https://github.com/zhangxiaomeng1/DualCamCreator", accent: "violet" },
+  { index: "05", name: "RatePilot", icon: "/studio/icons/ratepilot.webp", type: "海外 · 开发者工具", description: "帮助开发者比较不同市场的 App 与订阅定价策略。", href: "https://apps.apple.com/us/app/ratepilot-fx-pricing/id6782362394", accent: "mint" },
+  { index: "06", name: "DeepCleanup for Mac", icon: "/studio/icons/deepcleanup-mac.webp", type: "Mac · AI 工具", description: "把同一套清理体验延伸到桌面，继续解决数字生活里的冗余。", href: "https://apps.apple.com/us/app/deepcleanup/id6777946333?mt=12", accent: "sand" },
+  { index: "07", name: "LongShot", icon: "/studio/icons/longshot.webp", type: "iPhone · 效率工具", description: "把零散截图拼成一张连续、清晰、随时可以分享的长图。", href: "https://apps.apple.com/us/app/longshot-screenshot-stitch/id6745420963", accent: "blue" },
+  { index: "08", name: "Stamp Studio", icon: "/studio/icons/stamp-studio.webp", type: "iPhone / iPad · 效率工具", description: "导入文档、创建签名与印章，再把处理后的 PDF 带走。", href: "https://apps.apple.com/br/app/stamp-studio/id6790093959", accent: "yellow" },
+  { index: "09", name: "X Autonomy Countdown", icon: "/studio/icons/x-autonomy-countdown.webp", type: "Mac · 专注工具", description: "常驻菜单栏的倒计时，把一个当下任务清楚地放在眼前。", href: "https://apps.apple.com/us/app/x%E8%87%AA%E4%B8%BB%E5%80%92%E8%AE%A1%E6%97%B6/id6504705716?mt=12", accent: "grey" },
 ];

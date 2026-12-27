@@ -27,7 +27,7 @@
   --wb-violet: #8170ff;
   --wb-lime: #c9f36c;
   --wb-orange: #ff7448;
-  background: #101014;
+  background: #f4f6ed;
   color: var(--wb-ink);
   border-top: 1px solid #26262e;
 }
@@ -169,7 +169,7 @@
 
 .api-off {
   border-bottom: 0;
-  background: #211819;
+  background: #ffe5dc;
 }
 
 .api-off span {
@@ -177,7 +177,7 @@
 }
 
 .api-off strong {
-  color: #ff9680;
+  color: #913721;
 }
 
 .workbench-main {
@@ -247,7 +247,7 @@
   min-height: 164px;
   padding: 17px;
   border: 1px solid var(--wb-line);
-  background: #111116;
+  background: #fffdf7;
   color: var(--wb-ink);
   cursor: pointer;
   text-align: left;
@@ -255,13 +255,13 @@
 }
 
 .project-card:hover {
-  border-color: #686573;
+  border-color: #77826e;
   transform: translateY(-2px);
 }
 
 .project-card.active {
   border-color: var(--wb-lime);
-  background: #20251b;
+  background: #ebf4e3;
 }
 
 .project-card > span {
@@ -301,7 +301,7 @@
 
 .project-card b {
   margin-top: 13px;
-  color: #777580;
+  color: #50564c;
   font-size: 8px;
   letter-spacing: .08em;
 }
@@ -344,7 +344,7 @@
   min-height: 82px;
   padding: 13px;
   border: 0;
-  background: #121217;
+  background: #fffdf7;
   color: var(--wb-muted);
   cursor: pointer;
   text-align: left;
@@ -355,7 +355,7 @@
 .lane-tabs button span {
   display: block;
   margin-bottom: 15px;
-  color: #74727e;
+  color: #50564c;
   font-family: var(--font-geist-mono);
   font-size: 8px;
   letter-spacing: .16em;
@@ -371,7 +371,7 @@
 }
 
 .lane-tabs button.active span {
-  color: #dad4ff;
+  color: #385b41;
 }
 
 .task-form {
@@ -399,7 +399,7 @@
   border-right: 1px solid var(--wb-line);
   outline: 0;
   resize: vertical;
-  background: #111116;
+  background: #fffdf7;
   color: var(--wb-ink);
   font: inherit;
   font-size: 14px;
@@ -407,7 +407,7 @@
 }
 
 .task-input-row textarea::placeholder {
-  color: #62616c;
+  color: #50564c;
 }
 
 .task-input-row textarea:focus {
@@ -417,7 +417,7 @@
 .task-input-row > button {
   border: 0;
   background: var(--wb-lime);
-  color: #171915;
+  color: #ebf4e3;
   cursor: pointer;
   font-weight: 800;
 }
@@ -429,14 +429,14 @@
 }
 
 .task-input-row > button:hover {
-  background: #dcff8f;
+  background: #386747;
 }
 
 .form-foot {
   display: flex;
   justify-content: space-between;
   margin-top: 10px;
-  color: #74727e;
+  color: #50564c;
   font-size: 9px;
 }
 
@@ -458,7 +458,7 @@
 .workbench-notice {
   margin: 16px 0 0;
   padding: 10px 12px;
-  background: #20251b;
+  background: #ebf4e3;
   color: var(--wb-lime);
   font-size: 10px;
   line-height: 1.5;
@@ -473,7 +473,7 @@
 }
 
 .output-card > span {
-  color: #d9d3ff;
+  color: #385b41;
 }
 
 .output-card h2 {
@@ -483,7 +483,7 @@
 
 .output-card > p {
   margin: 24px 0;
-  color: #e5e1ff;
+  color: #385b41;
   font-size: 13px;
   line-height: 1.75;
 }
@@ -497,7 +497,7 @@
 .output-card small {
   display: block;
   margin-bottom: 11px;
-  color: #d9d3ff;
+  color: #385b41;
   font-size: 9px;
   letter-spacing: .12em;
 }
@@ -524,7 +524,7 @@
   position: relative;
   min-height: 220px;
   padding: 18px;
-  background: #111116;
+  background: #fffdf7;
   border: 1px solid var(--wb-line);
   display: flex;
   flex-direction: column;
@@ -538,7 +538,7 @@
 }
 
 .tool-symbol span {
-  color: #6e6c78;
+  color: #50564c;
   font-family: var(--font-geist-mono);
   font-size: 9px;
 }
@@ -550,16 +550,16 @@
   height: 44px;
   border-radius: 50%;
   background: var(--wb-ink);
-  color: #17171c;
+  color: #fffdf7;
   font-size: 18px;
 }
 
 .handoff-flow article:nth-child(2) .tool-symbol b {
-  background: #ded8ff;
+  background: #385b41;
 }
 
 .handoff-flow article:nth-child(3) .tool-symbol b {
-  background: #ffd2c2;
+  background: #913721;
 }
 
 .handoff-flow article:nth-child(4) .tool-symbol b {
@@ -583,7 +583,7 @@
   position: absolute;
   right: 12px;
   bottom: 10px;
-  color: #5c5a65;
+  color: #50564c;
   font-size: 18px;
 }
 
@@ -611,7 +611,7 @@
 
 .queue-tools button:first-child {
   border-color: var(--wb-violet);
-  color: #d9d3ff;
+  color: #385b41;
 }
 
 .queue-tools button:hover {
@@ -621,7 +621,7 @@
 
 .local-note {
   margin: 0 0 22px;
-  color: #74727e;
+  color: #50564c;
   font-size: 9px;
 }
 
@@ -649,7 +649,7 @@
 }
 
 .queue-copy > span {
-  color: #74727e;
+  color: #50564c;
   font-size: 9px;
   letter-spacing: .08em;
 }
@@ -663,7 +663,7 @@
 
 .progress-track {
   height: 3px;
-  background: #2a2931;
+  background: #e6eadf;
 }
 
 .progress-track i {
@@ -711,12 +711,12 @@
   margin-left: 6px;
   padding-inline: 8px;
   border-color: transparent;
-  color: #74727e;
+  color: #50564c;
 }
 
 .queue-action .remove-task:hover {
-  border-color: #6d4242;
-  color: #ff9680;
+  border-color: #cc9f91;
+  color: #913721;
 }
 
 .queue-empty {
@@ -755,7 +755,7 @@
   position: relative;
   min-height: 194px;
   padding: 17px;
-  background: #111116;
+  background: #fffdf7;
 }
 
 .business-loop article > span {
@@ -782,7 +782,7 @@
   position: absolute;
   top: 14px;
   right: 14px;
-  color: #585660;
+  color: #50564c;
   font-weight: 400;
 }
 
@@ -795,8 +795,8 @@
   margin: 14px 0 0;
   padding: 12px 14px;
   border-left: 2px solid var(--wb-orange);
-  background: #211819;
-  color: #d3a298;
+  background: #ffe5dc;
+  color: #913721;
   font-size: 10px;
   line-height: 1.6;
 }
@@ -836,8 +836,8 @@
 }
 
 .workbench-shell + .footer {
-  background: #101014;
-  color: #74727e;
+  background: #f4f6ed;
+  color: #50564c;
   border-top: 1px solid #34343d;
 }
 

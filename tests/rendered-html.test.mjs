@@ -29,7 +29,8 @@ test("all public content routes server-render", async () => {
     const html = await response.text();
     assert.match(html, /张晓檬/);
     if (path === "/plan") assert.match(html, /张晓檬主动设计人生·长期个人 IP 计划/);
-    if (path === "/media") assert.match(html, /胡楚靓|889\.2 万|实操教程类/);
+    if (path === "/media") assert.match(html, /三条内容线/);
+    assert.doesNotMatch(html, /ACCOUNT BENCHMARK|BENCHMARK ACCOUNT|打开数据页|账号量级只作背景/);
   }
 });
 
